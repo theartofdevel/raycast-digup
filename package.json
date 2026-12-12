@@ -90,7 +90,7 @@
     "check": "npm run build && npm run typecheck && npm test && npm run lint && npm run format:check"
   },
   "dependencies": {
-    "@raycast/api": "2.7.3",
+    "@raycast/api": "2.16.2",
     "plist": "^3.1.0"
   },
   "devDependencies": {
